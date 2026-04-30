@@ -101,7 +101,7 @@ Each region's analysis includes:
 
 ## Author
 
-Shavari Mhatre
+Shavari Mhatre and team 
 
 ## License
 
